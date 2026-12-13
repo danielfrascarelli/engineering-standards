@@ -6,13 +6,16 @@ This records how one local workspace is configured, so a new machine can be brou
 
 ## Agent plugins
 
-Both plugins are on the allowlist in [../tooling/PLUGINS.md](../tooling/PLUGINS.md).
+All three plugins are on the allowlist in [../tooling/PLUGINS.md](../tooling/PLUGINS.md).
 
 ```bash
 claude plugin marketplace add JuliusBrussee/caveman
 claude plugin install caveman@caveman
 
 claude plugin install frontend-design@claude-plugins-official
+
+claude plugin marketplace add DietrichGebert/ponytail
+claude plugin install ponytail@ponytail
 ```
 
 Resulting `~/.claude/settings.json` fragment:
@@ -21,11 +24,15 @@ Resulting `~/.claude/settings.json` fragment:
 {
   "enabledPlugins": {
     "caveman@caveman": true,
-    "frontend-design@claude-plugins-official": true
+    "frontend-design@claude-plugins-official": true,
+    "ponytail@ponytail": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
       "source": { "source": "github", "repo": "JuliusBrussee/caveman" }
+    },
+    "ponytail": {
+      "source": { "source": "github", "repo": "DietrichGebert/ponytail" }
     }
   }
 }
