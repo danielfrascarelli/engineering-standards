@@ -6,6 +6,34 @@ break a consuming repo.
 
 Newest first. Updated in the release pull request, never after the tag.
 
+## v0.2.0 — 2026-12-13
+
+Released from `main`: the plugin change reached `main` directly (#18). `develop` already carries
+#17, which is not in this release.
+
+### Breaking changes
+
+None.
+
+### Capabilities
+
+- [tooling/PLUGINS.md](tooling/PLUGINS.md): `ponytail` (`DietrichGebert/ponytail`) joins the approved
+  agent plugins. The rule "plugin behavior MUST NOT change what gets committed, only how the agent
+  speaks" is replaced by what it protected: a plugin MUST NOT lower the bar for what gets committed,
+  and MUST NOT be a reason to skip a MUST rule, validation at a trust boundary, error handling, a
+  security measure, or a required test. A plugin MAY steer how code is written.
+- [docs/workspace-setup.md](docs/workspace-setup.md): install commands and settings fragment for
+  `ponytail`.
+
+### Fixes
+
+None.
+
+### Migration
+
+None. Bump the `.standards` submodule to the `v0.2.0` commit. The rule change loosens, so a repo
+compliant before stays compliant.
+
 ## v0.1.0 — 2026-08-17
 
 First tagged release. The content already existed on `main`; this entry marks the point a consuming
